@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:37:40.069032+00:00",
+  "updated_at": "2026-11-30T19:19:32.941119+00:00",
   "articles": [
     {
       "source": "Cisco Security",
@@ -10,17 +10,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "description": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "date": "Sun, 29 Nov 2026 10:16:42 -0500"
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "description": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "date": "Mon, 30 Nov 2026 11:20:14 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "description": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related t",
-      "date": "Wed, 25 Nov 2026 18:09:06 +0000"
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+      "description": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on ",
+      "date": "Sun, 29 Nov 2026 18:15:41 +0000"
     },
     {
       "source": "Cisco Security",
@@ -31,17 +31,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "description": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 ",
-      "date": "Sun, 29 Nov 2026 09:20:29 -0500"
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "description": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need ",
+      "date": "Mon, 30 Nov 2026 10:01:11 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-      "description": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadran",
-      "date": "Wed, 25 Nov 2026 17:15:00 +0000"
+      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "description": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related t",
+      "date": "Wed, 25 Nov 2026 18:09:06 +0000"
     },
     {
       "source": "Cisco Security",
@@ -52,17 +52,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "description": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial a",
-      "date": "Sat, 28 Nov 2026 12:45:59 -0500"
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "description": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "date": "Mon, 30 Nov 2026 08:08:08 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-      "description": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Ma",
-      "date": "Fri, 20 Nov 2026 17:00:00 +0000"
+      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+      "description": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadran",
+      "date": "Wed, 25 Nov 2026 17:15:00 +0000"
     },
     {
       "source": "Cisco Security",
@@ -73,17 +73,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "description": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "date": "Sat, 28 Nov 2026 10:32:49 -0500"
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "description": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "date": "Mon, 30 Nov 2026 07:39:54 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Security for the agentic era, powered by Microsoft Perception",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/",
-      "description": "Read about updates to Microsoft Perception and the new Microsoft Security cyber stack to defend against threats, secure agents, and protect your digital estate. The post Security for the agentic era, powered by Microsoft",
-      "date": "Tue, 17 Nov 2026 18:14:00 +0000"
+      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
+      "description": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Ma",
+      "date": "Fri, 20 Nov 2026 17:00:00 +0000"
     }
   ],
   "sources": [

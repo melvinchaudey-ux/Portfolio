@@ -1,19 +1,61 @@
 {
-  "updated_at": "2026-11-30T19:19:32.941119+00:00",
+  "updated_at": "2026-12-02T02:41:13.370062+00:00",
   "articles": [
     {
       "source": "Cisco Security",
       "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
       "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
       "description": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 an",
-      "date": "2026-11-27 20:04:26.0"
+      "date": "2026-12-01 19:55:40.0"
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "description": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "date": "Mon, 30 Nov 2026 11:20:14 -0500"
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "description": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "date": "Tue, 01 Dec 2026 16:59:05 -0500"
+    },
+    {
+      "source": "Microsoft Security",
+      "title": "Threat actors use AI-assisted framework to target Linux systems",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "description": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared f",
+      "date": "Tue, 01 Dec 2026 22:34:57 +0000"
+    },
+    {
+      "source": "Cisco Security",
+      "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "description": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. F",
+      "date": "2026-12-01 16:11:16.0"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "description": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "date": "Tue, 01 Dec 2026 15:35:25 -0500"
+    },
+    {
+      "source": "Microsoft Security",
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "description": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadra",
+      "date": "Tue, 01 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "Cisco Security",
+      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "description": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and la",
+      "date": "2026-11-30 21:31:10.0"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "description": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "date": "Tue, 01 Dec 2026 14:59:41 -0500"
     },
     {
       "source": "Microsoft Security",
@@ -31,10 +73,10 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "description": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need ",
-      "date": "Mon, 30 Nov 2026 10:01:11 -0500"
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "description": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "date": "Tue, 01 Dec 2026 13:07:57 -0500"
     },
     {
       "source": "Microsoft Security",
@@ -42,48 +84,6 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
       "description": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related t",
       "date": "Wed, 25 Nov 2026 18:09:06 +0000"
-    },
-    {
-      "source": "Cisco Security",
-      "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20UCS%20and%20UCS-Based%20Appliances%20UEFI%20Shell%20Secure%20Boot%20Bypass%20Vulnerability%26vs_k=1",
-      "description": "A vulnerability in the Unified Extensible Firmware Interface (UEFI) Shell implementation of Cisco UCS Servers and UCS-based appliances could allow an authenticated attacker with valid credentials for a user account with ",
-      "date": "2026-11-25 18:29:45.0"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "description": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "date": "Mon, 30 Nov 2026 08:08:08 -0500"
-    },
-    {
-      "source": "Microsoft Security",
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-      "description": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadran",
-      "date": "Wed, 25 Nov 2026 17:15:00 +0000"
-    },
-    {
-      "source": "Cisco Security",
-      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
-      "description": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as t",
-      "date": "2026-11-24 21:17:47.0"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "description": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "date": "Mon, 30 Nov 2026 07:39:54 -0500"
-    },
-    {
-      "source": "Microsoft Security",
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/",
-      "description": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Ma",
-      "date": "Fri, 20 Nov 2026 17:00:00 +0000"
     }
   ],
   "sources": [

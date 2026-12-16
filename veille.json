@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:53:35.186031+00:00",
+  "updated_at": "2026-12-16T02:23:25.063433+00:00",
   "articles": [
     {
       "source": "Cisco Security",
@@ -10,17 +10,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "description": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "date": "Mon, 14 Dec 2026 16:56:54 -0500"
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "description": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "date": "Tue, 15 Dec 2026 15:53:52 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "description": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, a",
-      "date": "Mon, 14 Dec 2026 18:45:07 +0000"
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "description": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. Th",
+      "date": "Tue, 15 Dec 2026 19:15:00 +0000"
     },
     {
       "source": "Cisco Security",
@@ -31,17 +31,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "description": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "date": "Mon, 14 Dec 2026 15:59:49 -0500"
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "description": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "date": "Tue, 15 Dec 2026 15:00:03 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-      "description": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called ag",
-      "date": "Sat, 12 Dec 2026 03:20:24 +0000"
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "description": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, a",
+      "date": "Mon, 14 Dec 2026 18:45:07 +0000"
     },
     {
       "source": "Cisco Security",
@@ -52,17 +52,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "description": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-      "date": "Mon, 14 Dec 2026 14:32:22 -0500"
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "date": "Tue, 15 Dec 2026 11:18:25 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-      "description": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The p",
-      "date": "Fri, 11 Dec 2026 21:40:18 +0000"
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "description": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called ag",
+      "date": "Sat, 12 Dec 2026 03:20:24 +0000"
     },
     {
       "source": "Cisco Security",
@@ -73,17 +73,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "description": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo",
-      "date": "Mon, 14 Dec 2026 11:36:17 -0500"
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "description": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials",
+      "date": "Tue, 15 Dec 2026 11:00:30 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-      "description": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorpo",
-      "date": "Fri, 11 Dec 2026 17:00:00 +0000"
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "description": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The p",
+      "date": "Fri, 11 Dec 2026 21:40:18 +0000"
     }
   ],
   "sources": [

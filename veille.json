@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:17:47.217493+00:00",
+  "updated_at": "2026-12-17T13:12:26.432327+00:00",
   "articles": [
     {
       "source": "Cisco Security",
@@ -10,10 +10,10 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDS",
-      "date": "Wed, 16 Dec 2026 11:46:07 -0500"
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "date": "Thu, 17 Dec 2026 07:21:42 -0500"
     },
     {
       "source": "Microsoft Security",
@@ -31,10 +31,10 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and ",
-      "date": "Wed, 16 Dec 2026 10:28:51 -0500"
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "date": "Thu, 17 Dec 2026 06:19:46 -0500"
     },
     {
       "source": "Microsoft Security",
@@ -52,10 +52,10 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "description": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligenc",
-      "date": "Wed, 16 Dec 2026 10:00:10 -0500"
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "description": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "date": "Thu, 17 Dec 2026 05:00:00 -0500"
     },
     {
       "source": "Microsoft Security",
@@ -73,10 +73,10 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [..",
-      "date": "Wed, 16 Dec 2026 08:01:09 -0500"
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "description": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "date": "Wed, 16 Dec 2026 20:34:34 -0500"
     },
     {
       "source": "Microsoft Security",

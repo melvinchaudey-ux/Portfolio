@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:37:06.007957+00:00",
+  "updated_at": "2027-01-01T15:00:32.426379+00:00",
   "articles": [
     {
       "source": "Cisco Security",
@@ -10,17 +10,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "description": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "date": "Thu, 31 Dec 2026 03:15:23 -0500"
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "description": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "date": "Fri, 01 Jan 2027 08:31:39 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
-      "description": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence ",
-      "date": "Wed, 30 Dec 2026 21:00:00 +0000"
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "description": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI ",
+      "date": "Thu, 31 Dec 2026 20:00:00 +0000"
     },
     {
       "source": "Cisco Security",
@@ -31,17 +31,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "description": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log",
-      "date": "Wed, 30 Dec 2026 17:47:28 -0500"
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "description": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "date": "Thu, 31 Dec 2026 15:56:54 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-      "description": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: Wh",
-      "date": "Wed, 23 Dec 2026 22:22:29 +0000"
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "description": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence ",
+      "date": "Wed, 30 Dec 2026 21:00:00 +0000"
     },
     {
       "source": "Cisco Security",
@@ -52,17 +52,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "description": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "date": "Wed, 30 Dec 2026 11:31:42 -0500"
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "description": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "date": "Thu, 31 Dec 2026 11:14:11 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "description": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration cre",
-      "date": "Wed, 23 Dec 2026 03:35:12 +0000"
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "description": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: Wh",
+      "date": "Wed, 23 Dec 2026 22:22:29 +0000"
     },
     {
       "source": "Cisco Security",
@@ -73,17 +73,17 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "description": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "date": "Wed, 30 Dec 2026 10:26:18 -0500"
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "description": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "date": "Thu, 31 Dec 2026 10:49:47 -0500"
     },
     {
       "source": "Microsoft Security",
-      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-      "description": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerabil",
-      "date": "Wed, 23 Dec 2026 02:43:08 +0000"
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "description": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration cre",
+      "date": "Wed, 23 Dec 2026 03:35:12 +0000"
     }
   ],
   "sources": [
